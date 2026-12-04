@@ -5,6 +5,8 @@ VisualStudioVersion = 17.13.35913.81 d17.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotificationDemo.Api", "NotificationDemo.Api\NotificationDemo.Api.csproj", "{23F1ECEE-C865-40DE-B2A6-676B755BBA2D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotificationDemo.Worker", "NotificationDemo.Worker\NotificationDemo.Worker.csproj", "{9B02AFA9-29BF-4274-9DCE-E7C3610FBFB4}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{23F1ECEE-C865-40DE-B2A6-676B755BBA2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{23F1ECEE-C865-40DE-B2A6-676B755BBA2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{23F1ECEE-C865-40DE-B2A6-676B755BBA2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B02AFA9-29BF-4274-9DCE-E7C3610FBFB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B02AFA9-29BF-4274-9DCE-E7C3610FBFB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B02AFA9-29BF-4274-9DCE-E7C3610FBFB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B02AFA9-29BF-4274-9DCE-E7C3610FBFB4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
